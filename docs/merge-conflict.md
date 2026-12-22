@@ -1,4 +1,4 @@
 # Merge Conflict Resolution
-
-- Conflict: `README.md` `Scripts:` line differed between `main` (after merging `feature/healthcheck`) and `feature/setup-script`.
-- Resolution: Kept both `healthcheck.sh` and `setup.sh` in `README.md`, staged both files, and completed the merge commit.
+- Conflict: the README.md "Scripts:" line differed between feature/healthcheck and main.
+- Resolution: kept both healthcheck.sh and setup.sh, using the GitHub web editor.
+- Commit: 518c705
